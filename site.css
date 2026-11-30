@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  --ink: #162733;
+  --muted: #465b69;
+  --link: #145184;
+  --line: #c5d3da;
+  --paper: #f7f9f8;
+  --shell: #142431;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.58; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #1781b4; outline-offset: 4px; border-radius: 1px; }
+header { background: var(--shell); color: #f4f9fb; }
+.header-inner, main, footer > div { width: min(100% - 3rem, 47rem); margin-inline: auto; }
+.header-inner { display: flex; justify-content: space-between; gap: 1.25rem; align-items: center; min-height: 4.5rem; }
+header a { color: inherit; }
+a.wordmark { font-weight: 750; letter-spacing: -.04em; text-decoration: none; font-size: 1.3rem; }
+nav { display: flex; gap: 1.4rem; }
+nav a { font-size: .95rem; padding: .55rem 0; text-decoration: none; border-bottom: 2px solid transparent; }
+nav a:hover, nav a[aria-current] { border-color: #a5d6f0; }
+main { padding: clamp(2.7rem, 7vw, 5rem) 0 3.5rem; }
+h1 { font-size: clamp(2.2rem,5vw,3.2rem); margin: 0; line-height: 1.1; letter-spacing: -.045em; }
+h2 { font-size: 1.38rem; line-height: 1.25; margin: 0 0 .6rem; letter-spacing: -.025em; }
+p { margin: .55rem 0; max-width: 65ch; }
+.lead { font-size: 1.14rem; color: var(--muted); margin: 1rem 0 .8rem; }
+.date, footer { font-size: .9rem; color: var(--muted); }
+section { margin-top: 1.8rem; border-top: 1px solid var(--line); padding-top: 1.65rem; }
+.contact { font-weight: 650; margin-block: .5rem .85rem; }
+.more { margin-top: 2.3rem; }
+footer { border-top: 1px solid var(--line); padding-block: 1.15rem 1.8rem; }
+.skip { position: absolute; transform: translateY(-150%); left: .6rem; padding: .45rem .7rem; background: white; z-index: 1; }
+.skip:focus { transform: translateY(.6rem); }
+@media (max-width: 420px) {
+  .header-inner, main, footer > div { width: calc(100% - 2.25rem); }
+  .header-inner { min-height: 3.8rem; }
+  nav { gap: 1rem; }
+}
